@@ -20,8 +20,7 @@ const MOVIES = [
     ],
     image: "images/spiderman-into-the-spiderverse.webp",
     post : "posters/spiderman-into-the-spiderverse.webp",
-    movie: "https://drive.google.com/file/d/1Gp-v1xvRausPDh9c88yxOSFusXM9dkwE/preview",
-    producer: ["Sony Pictures Entertainment","Marvel Entertainment","Columbia Pictures","Sony Pictures Animation","Avi Arad Productions","Lord Miller"]
+    movie: "https://drive.google.com/file/d/1Gp-v1xvRausPDh9c88yxOSFusXM9dkwE/preview"
   },
   {
     id: "spiderman2-across-the-spiderverse",
@@ -43,7 +42,7 @@ const MOVIES = [
   },
   {
     id: "spiderman3-beyond-into-the-spiderverse",
-    title: "Spider-Man 3 Proximamente[2027]: Beyond into the spiderverse",
+    title: "Spider-Man 3:Más Allá Del Spiderverse | Proximamente 18 de junio de 2027",
     year: 2027,
     duration: "2h 20m",
     rating: "PG",
@@ -172,21 +171,21 @@ const MOVIES = [
   },
   {
     id: "la-leyenda-de-la-nahuala",
-    title: "La Leyenda de la Nahuala | Próximamente",
+    title: "La Leyenda de la Nahuala",
     year: 2007,
-    duration: "1h ",
+    duration: "1h 35m",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Infantil", "Terror"],
+    description: "Leo debe reunir todo el valor que pueda para rescatar a su hermano Nando de la maldición de la Nahuala, el personaje de las historias con las que Nando lo asustaba.",
     trailerUrl: "trailers/",
     image: "images/la-leyenda-de-la-nahuala.webp",
     post: "posters/la-leyenda-de-la-nahuala.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1zysxuqcGdEs7E5aTMA3gT6pnS2p2eSV5/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-de-la-llorona",
-    title: "La Leyenda de la Llorona | Próximamente",
+    title: "La Leyenda de la Llorona",
     year: 2011,
     duration: "1h ",
     rating: "A",
@@ -195,12 +194,12 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-leyenda-de-la-llorona.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1RmTB31IcjqnRj05Ms0bzgRm0ZVuBvxaf/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-de-las-momias",
-    title: "La Leyenda de las Momias | Próximamente",
+    title: "La Leyenda de las Momias",
     year: 2014,
     duration: "1h ",
     rating: "A",
@@ -210,11 +209,11 @@ const MOVIES = [
     image: image,
     post: "posters/la-leyenda-de-las-momias.webp",
     movie: "",
-    estreno: "Próximamente"
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-del-chupacabras",
-    title: "La Leyenda del ChupaCabras | Próximamente",
+    title: "La Leyenda del ChupaCabras",
     year: 2016,
     duration: "1h ",
     rating: "A",
@@ -224,11 +223,11 @@ const MOVIES = [
     image: image,
     post: "posters/la-leyenda-del-chupacabras.webp",
     movie: "",
-    estreno: "Próximamente"
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-del-charro-negro",
-    title: "La Leyenda del Charro Negro | Próximamente",
+    title: "La Leyenda del Charro Negro",
     year: 2018,
     duration: "1h ",
     rating: "A",
@@ -241,21 +240,21 @@ const MOVIES = [
     image: image,
     post: "posters/la-leyenda-del-charro-negro.webp",
     movie: "",
-    estreno: "Próximamente"
+    estreno: "maraton"
   },
   {
     id: "las-leyendas_el-origen",
-    title: "La Leyendas - El Origen | Próximamente",
-    year: 2018,
-    duration: "1h ",
+    title: "La Leyendas - El Origen",
+    year: 2022,
+    duration: "1h 25m",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Terror", "Aventura","Infantil"],
+    description: "La vida de Finado y Moribunda cambia radicalmente cuando su misión se vuelve salvar a un bebé humano que cruzó el portal que separa los Reinos de los Vivos y los Muertos ya que ha arruinado los malévolos planes de Moira, una poderosa hechicera.",
     trailerUrl: "trailers/",
     image: "images/las-leyendas_el-origen.webp",
     post: "posters/las-leyendas_el-origen.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1qZeUIvKCizmy5glUvkiCveeywxFnsxw8/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-de-los-chaneques",
@@ -381,6 +380,50 @@ const MOVIES = [
     post: "posters/mufasa.webp",
     movie: "https://drive.google.com/file/d/1kpAxZOwLmSTcZZnHZ_vDlfNHqv9ZtGgz/preview"
   },
+{
+    id: "the-king-lion",
+    title: "El Rey León | Próximamente",
+    year: 1998,
+    duration: "1h 21m",
+    rating: "B",
+    calidad: "360p",
+    genres: ["Infantil","Musical","Animación"],
+    description:"",
+    trailerUrl: "trailers/",
+    image: "images/the-king-lion.webp",
+    post: "posters/the-king-lion.webp",
+    movie: "",
+    estreno: "proximamente"
+},
+{
+    id: "the-king-lion-2_simba_s-pride",
+    title: "El Rey León 2: El Reinado de Simba",
+    year: 1998,
+    duration: "1h 21m",
+    rating: "B",
+    calidad: "360p",
+    genres: ["Infantil","Musical","Animación"],
+    description:"La película se centra en Kiara, la hija de Simba y Nala, quien se enamora de Kovu, un león macho rebelde de una manada desterrada que una vez fue leal al malvado tío de Simba, Scar. Separados por el prejuicio de Simba contra el orgullo desterrado y un complot vengativo planeado por Zira, la madre adoptiva de Kovu, ambos leones tendrán que luchar por unir su amor y afecto para mantenerse alejados del orgullo y poder estar juntos.",
+    trailerUrl: "trailers/",
+    image: "images/the-king-lion2-simba-s-pride.webp",
+    post: "posters/the-king-lion2-simba-s-pride.webp",
+    movie: "https://drive.google.com/file/d/1j48ltJRZY1FXXOJvA2avmBDh3RxWDcJH/preview"
+},
+{
+    id: "the-king-lion_live-action",
+    title: "El Rey León | Live Action | Próximamente",
+    year: 2019,
+    duration: "1h 21m",
+    rating: "B",
+    calidad: "360p",
+    genres: ["Infantil","Musical","Animación"],
+    description:"",
+    trailerUrl: "trailers/",
+    image: "images/the-king-lion-live-action.webp",
+    post: "posters/the-king-lion-live-action.webp",
+    movie: "",
+    estreno: "proximamente"
+},
   {
     id: "how-train-your-dragon",
     title: "Cómo Entrenar a tu Dragón",
@@ -433,6 +476,20 @@ const MOVIES = [
     post: "posters/how-train-your-dragon-2025.webp",
     movie: "https://drive.google.com/file/d/1H38GlsIAHeh0wPGTgpz7woih5sktNfwB/preview"
   },
+  {
+    id: "how-train-your-dragon-live-action2",
+    title: "Cómo Entrenar a tu Dragón 2 - Live Action | Próximamente el 11 de Junio de 2027",
+    year: 2027,
+    duration: "2h 10m",
+    rating: "",
+    genres: ["Aventura","Infantil","Acción"],
+    description:"",
+    trailerUrl: "trailers/",
+    image: "images/how-train-your-dragon-live-action2.webp",
+    post: "posters/how-train-your-dragon-live-action2.webp",
+    movie: "preview",
+    estreno:"Próximamente"
+  },
   { id: "avatar-2009",
     title: "Avatar",
     year: 2009,
@@ -469,8 +526,7 @@ const MOVIES = [
     trailerUrl: "trailers/avatar3-fireandash.mp4",
     image: "images/avatar3-fireandash.webp",
     post: "posters/avatar3-fireandash.webp",
-    movie: "https://drive.google.com/file/d/1U2qmeyD680pgJMWn1vVY3pIUu-GjHWgV/preview",
-    estreno: "maraton"
+    movie: "https://drive.google.com/file/d/1U2qmeyD680pgJMWn1vVY3pIUu-GjHWgV/preview"
   },
   {
     id: "avatar4-the-tulkun-rider",
@@ -628,8 +684,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "images/miraculous-world-5.webp",
     post : "posters/miraculous-tokio.jpg",
-    movie: "aun no",
-    estreno: "https://drive.google.com/file/d/1e9r7j8CkkhBpx0EPWwxoIshq3ZklTO06/preview"
+    movie: "https://drive.google.com/file/d/1e9r7j8CkkhBpx0EPWwxoIshq3ZklTO06/preview"
   },
   {
     id: "miraculous-awakening",
@@ -639,7 +694,10 @@ const MOVIES = [
     rating: "PG-",
     genres: ["Animación", "Aventura", "Romance","Infantil","Músical"],
     description:"Un guardián de joyas mágicas convierte a una chica peculiar y a un chico popular en superhéroes. No obstante, jamás podrán revelar su verdadera identidad, ni siquiera el uno al otro.",
-    trailerUrl: "trailers/miraculous-awakening.mp4",
+    trailerUrl: [
+      "trailers/miraculous-awakening.mp4",
+      "trailers/clip/Por-supuesto-que-tenía-que-salir-el-mimo-en-La-Pelicula.mp4"
+                ],
     image: "https://preview.redd.it/predictions-hopes-for-the-miraculous-awakening-sequels-v0-i9xn116q7jtb1.jpg?width=640&crop=smart&auto=webp&s=282d8dd69dbe6cce784798e6029b62fb3ca7fbfa",
     post: "posters/miraculous-awakening.webp",
     movie: "https://drive.google.com/file/d/1LxopTMByDv1hArzUF0mnjodfHOoHJx4h/preview"
@@ -786,7 +844,7 @@ const MOVIES = [
     rating: "PG-13",
     genres: ["Comedia", "Acción"],
     description:"Wade Wilson (Deadpool) abandona su retiro para unirse a una versión alterna de Wolverine, con el objetivo de salvar el multiverso de una amenaza externa. La historia comienza cuando la Autoridad de Variación Temporal (TVA) interrumpe la vida de Wade, llevándolo a una misión para enfrentar una crisis que podría borrar su universo de la existencia.",
-    trailerUrl: sampleTrailer,
+    trailerUrl: "trailers/clip/Desde que Deadpool vio esas armas se enamoro 😎😎😍(720P_HD).mp4",
     image: "https://moviepostermexico.com/cdn/shop/files/deadpool_and_wolverine_ver6_xlg_1024x1024@2x.jpg?v=1725044429",
     post: "posters/deadpool-3.webp",
     movie: "https://drive.google.com/file/d/1w9pPohiLbkp3GTjTJNqPsh60khrX68Ab/preview"
@@ -1225,8 +1283,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "https://lumiere-a.akamaihd.net/v1/images/toy_story_c00b8d79.jpeg?region=0,0,1080,1350",
     post: "posters/toy-story-5.webp",
-    movie: "https://drive.google.com/file/d/1jpjpgs6uTEoa7JSdVwoEO_Pc2QulQ2Cv/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/1jpjpgs6uTEoa7JSdVwoEO_Pc2QulQ2Cv/preview"
   },
   {
     id: "guardians-of-the-galaxy",
@@ -1239,8 +1296,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "https://m.media-amazon.com/images/M/MV5BYWI0NTNlN2MtMWRjNy00M2QwLWFlZTgtZTlkMTZiYTU2NTk1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     post: "posters/guardians-of-the-galaxy.webp",
-    movie: "https://drive.google.com/file/d/1x5il-6bRAx6IGrwWnZlNrNwbc-GW16WK/preview",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1x5il-6bRAx6IGrwWnZlNrNwbc-GW16WK/preview"
   },
   {
     id: "guardians-of-the-galaxy-2",
@@ -1472,7 +1528,7 @@ const MOVIES = [
   },
   {
     id: "inside-out2",
-    title: "Intensamente 2 - 360 (Grabado de Cine)",
+    title: "Intensamente 2",
     year: 2024,
     duration: "1h 36m",
     rating: "PG-13",
@@ -1482,21 +1538,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "images/inside-out2.webp",
     post: "posters/inside-out2.webp",
-    movie: "https://drive.google.com/file/d/19t0x3ixt8Xbf9ZV9dqhqdGWZevUsnt-K/preview"
-  },
-  {
-    id: "inside-out2-720",
-    title: "Intensamente 2 - 720",
-    year: 2024,
-    duration: "1h 36m",
-    rating: "PG-13",
-    calidad: "360p",
-    genres: ["Infantil","Comedia","Animación"],
-    description:"Ahora que es adolescente, Riley experimenta nuevos sentimientos como Ansiedad y Envidia, que se imponen a los viejos mientras ella duda sobre si abandonar a sus antiguas amigas por otras de la escuela secundaria.",
-    trailerUrl: sampleTrailer,
-    image: "images/inside-out2.webp",
-    post: "posters/inside-out2.webp",
-    movie: "https://drive.google.com/file/d/1be-AUboq2_1vzBWt41QBXdoW0YWb_ljn/preview"
+    movie: "https://drive.google.com/file/d/16obEGyLITkSHiGvyWZEyyswOEYPkMaCK/preview"
   },
   {
     id: "thor",
@@ -1779,7 +1821,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: "images/zootopia2.webp",
     post: "posters/zootopia2.webp",
-    movie: "https://drive.google.com/file/d/1ivdIuaIVLdr_Ov7pv2Hfp5_0ctRNRW3m/preview"
+    movie: "https://drive.google.com/file/d/1uoIC4Fb31Eh_h1ws5j3wAAz_P52-QQIo/preview"
 },
 {
     id: "spiderman-no-way-home",
@@ -1810,7 +1852,7 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1z9vVhWTn7h30E_S4B45GPFoKKstdhGwo/preview"
 },
 {
-    id: "transporter",
+    id: "transporter", 
     title: "El Transportador | Próximamente",
     year: 2008,
     duration: "1h 44m",
@@ -1907,8 +1949,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: "images/demon-slayer-kimetsu-no-yaiba-infinity-castle.webp",
     post: "posters/demon-slayer-kimetsu-no-yaiba-infinity-castle.webp",
-    movie: "https://drive.google.com/file/d/1G5K2YNW9a_I165aXURNMnFs692LRegGD/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/1G5K2YNW9a_I165aXURNMnFs692LRegGD/preview"
 },
 {
     id: "hotaru-no-mori-e",
@@ -1923,48 +1964,6 @@ const MOVIES = [
     image: "images/hotaru-no-mori-e.webp",
     post: "posters/hotaru-no-mori-e.webp",
     movie: "https://drive.google.com/file/d/1iXOI6IpSTAJKBT6IRDP99hq0a96AJdJd/preview"
-},
-{
-    id: "the-king-lion",
-    title: "El Rey León",
-    year: 1998,
-    duration: "1h 21m",
-    rating: "B",
-    calidad: "360p",
-    genres: ["Infantil","Musical","Animación"],
-    description:"",
-    trailerUrl: "trailers/",
-    image: image,
-    post: "posters/the-king-lion.webp",
-    movie: ""
-},
-{
-    id: "the-king-lion_live-action",
-    title: "El Rey León | Live Action",
-    year: 1998,
-    duration: "1h 21m",
-    rating: "B",
-    calidad: "360p",
-    genres: ["Infantil","Musical","Animación"],
-    description:"",
-    trailerUrl: "trailers/",
-    image: image,
-    post: "posters/the-king-lion-live-action.webp",
-    movie: ""
-},
-{
-    id: "the-king-lion-2_simba_s-pride",
-    title: "El Rey León 2: El Reinado de Simba",
-    year: 1998,
-    duration: "1h 21m",
-    rating: "B",
-    calidad: "360p",
-    genres: ["Infantil","Musical","Animación"],
-    description:"La película se centra en Kiara, la hija de Simba y Nala, quien se enamora de Kovu, un león macho rebelde de una manada desterrada que una vez fue leal al malvado tío de Simba, Scar. Separados por el prejuicio de Simba contra el orgullo desterrado y un complot vengativo planeado por Zira, la madre adoptiva de Kovu, ambos leones tendrán que luchar por unir su amor y afecto para mantenerse alejados del orgullo y poder estar juntos.",
-    trailerUrl: "trailers/",
-    image: "images/the-king-lion2-simba-s-pride.webp",
-    post: "posters/the-king-lion2-simba-s-pride.webp",
-    movie: "https://drive.google.com/file/d/1j48ltJRZY1FXXOJvA2avmBDh3RxWDcJH/preview"
 },
 {
     id: "ultraviolet",
@@ -2074,7 +2073,7 @@ const MOVIES = [
     genres: ["Romance","Anime","Fantasía"],
     description:"Cuando Hodaka Morishima,un adolescente se escapa de su casa en una isla para irse a Tokio y entabla una amistad con Hina Amano, quien es una chica huérfana que vive con su hermano menor. Hina tiene el poder mágico de hacer que salga el sol mediante plegarias y juntos forman un negocio para detener la lluvia en un Tokio gris. El problema es que el poder de Hina tiene un costo muy alto. Ella debe sacrificarse como la 'chica del sol'. Hodaka se niega a perderla y sube al cielo para rescatarla. Él elige el amor por encima del buen clima de la ciudadque parece ser capaz de manipular el clima.",
     trailerUrl: "trailers/",
-    image: "images/el-tiempo-contigo.webp",
+    image: "images/weathering-with-you.webp",
     post: "posters/el-tiempo-contigo.webp",
     movie: "https://drive.google.com/file/d/17-jwn6MaaXOzYeBM_jjMGBzSk4xcN2ih/preview"
 },
@@ -2124,19 +2123,19 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "movie-5",
-    title: "Proximamente | Avengers: Doomsday",
-    year: 2014,
-    duration: "1h ",
+    id: "avengers5-doomsday",
+    title: "Avengers: Doomsday",
+    year: 2026,
+    duration: "2h 30min",
     rating: "B",
     calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    genres: ["Ciencia Ficción","Acción"],
+    description:"Avengers: Doomsday sigue a los Vengadores, los Cuatro Fantásticos, los X-Men y otros héroes de tres universos distintos que deben unir fuerzas —y dejar atrás sus recelos— para evitar el colapso del multiverso provocado por el Doctor Doom",
     trailerUrl: "trailers/",
-    image: image,
-    post: "posters/avengers-doomsday.webp",
-    movie: "",
-    estreno: "Próximamente"
+    image: "images/avengers5-doomsday.webp",
+    post: "posters/avengers5-doomsday.webp",
+    movie: "https://drive.google.com/file/d/1utbU-xvkE4VIWqVb77tCPJOYjXeDClcr/preview",
+    estreno: "maraton"
 },
 {
     id: "movie-6",
@@ -2169,7 +2168,7 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "movie-8",
+    id: "avengers-2",
     title: "Los Vengadores - Avengers: Era de Ultrón",
     year: 2014,
     duration: "1h ",
@@ -2184,7 +2183,7 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "movie-9",
+    id: "the-avengers",
     title: "Los Vengadores - Avengers",
     year: 2014,
     duration: "1h ",
@@ -2301,12 +2300,12 @@ const MOVIES = [
     genres: ["Acción","Aventura","Animación"],
     description:"Yohualli Coatl vive una tragedia cuando su padre es asesinado por españoles. Yohualli escapa a Tenochtitlán para advertir a Moctezuma. En el templo de Tzinacan, el dios murciélago, Yohualli se entrena con su mentor, para vengar la muerte de su padre.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/batman-azteca.webp",
     post: "posters/batman-azteca.webp",
     movie: "https://drive.google.com/file/d/16LnZFr5E2OaH57lu9zIDo9Kl8NXP8I7N/preview"
 },
 {
-    id: "red-notice",
+    id: "red-notice", 
     title: "Alerta Roja",
     year: 2021,
     duration: "1h 58m",
@@ -2315,7 +2314,7 @@ const MOVIES = [
     genres: ["Acción","Comedia"],
     description: "John Hartley, agente de la Interpol, no tendrá otro remedio que aliarse con el ladrón de arte más célebre de todos los tiempos, Nolan Booth, para capturar a la ladrona de arte más buscada del presente: la seductora y peligrosa Sarah Black.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/red-notice.webp",
     post: "posters/red-notice.webp",
     movie: "https://drive.google.com/file/d/1h0LNCrTDg0zjK48iBTMzsoWlo-7rXyVW/preview"
 },
@@ -2366,18 +2365,18 @@ const MOVIES = [
 },
 {
     id: "leo-2023",
-    title: "Proximamente | Leo",
+    title: "Leo",
     year: 2023,
     duration: "1h ",
     rating: "B",
     calidad: "360p",
     genres: ["..."],
     description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
-    trailerUrl: "trailers/",
-    image: image,
+    trailerUrl: "",
+    image: "images/leo-2023.webp",
     post: "posters/leo-2023.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1NwMlsTD4dsUGiza67UzAeGfvnRmfsm3g/preview",
+    estreno: "maraton"
 },
 {
     id: "movie-20",
@@ -2494,7 +2493,7 @@ const MOVIES = [
     genres: ["..."],
     description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/the-proposal.webp",
     post: "posters/the-proposal.webp",
     movie: "https://drive.google.com/file/d/1Ty3Txn_Vx-7m37MnRMRP8_JJ2ggcgKgW/preview",
     estreno:"maraton"
@@ -2524,7 +2523,7 @@ const MOVIES = [
     genres: ["Terror","Misterio"],
     description:"Una misteriosa carta de Mary, un amor de su pasado, lleva a James a Silent Hill, el lugar donde alguna vez compartieron su vida, pero que ahora está sumido en la oscuridad. Mientras busca a Mary, James enfrenta a criaturas monstruosas y descubre una escalofriante verdad que lo llevará al límite de la cordura.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/return-to-silent-hill.webp",
     post: "posters/return-to-silent-hill.webp",
     movie: "https://drive.google.com/file/d/1-OtNSJoln9dOV8aqJjpNfRmcY4IBRXaW/preview"
 },
@@ -2543,7 +2542,7 @@ const MOVIES = [
     "La Cabra Que Cambió EL Juego",
     "Goat"
     ],
-    image: image,
+    image: "images/goat.webp",
     post: "posters/goat.webp",
     movie: "https://drive.google.com/file/d/1p1o6NMaA-tguMzmsuWUijS77LOVWjBTV/preview"
 },
@@ -2577,9 +2576,38 @@ const MOVIES = [
     "jackson",
     "maicol"
     ],
-    image: image,
+    image: "images/michael.webp",
     post: "posters/michael.webp",
     movie: "https://drive.google.com/file/d/1jDVBJCskPOH3p3cct7kJX52d3wlRxw16/preview"
+},
+{
+    id: "scary-movie-6",
+    title: "Scary Movie 6 - Terroríficamente Incorrecta",
+    year: 2026,
+    duration: "1h 36min",
+    rating: "B",
+    calidad: "720p",
+    genres: ["Terror","Comedia"],
+    description:"Un nuevo grupo de víctimas desprevenidas termina atrapado en una serie de situaciones absurdas y cada vez más ridículas, mientras la última entrega de la franquicia de terror-parodia se burla de las películas de terror modernas y de la cultura pop.",
+    trailerUrl: "trailers/",
+    image: "images/scary-movie-6.webp",
+    post: "posters/scary-movie-6.png",
+    movie: "https://drive.google.com/file/d/18qUf4wQScqwvKqEhSYG2NZunyPtuRR5u/preview",
+},
+{
+    id: "scream-7",
+    title: "Scream 7",
+    year: 2026,
+    duration: "1h 54m",
+    rating: "C",
+    calidad: "360p",
+    genres: ["Terror","Misterio","Horror","Misterio","Intigrante"],
+    description:"Ghostface regresa sediento de venganza - y esta vez es personal. Sidney Prescott (Neve Campbell) ha construido una vida tranquila con su familia, pero sus peor temor se hace realidad cuando su hija (Isabel May) se convierte en su próximo objetivo.",
+    trailerUrl: "trailers/",
+    image: "images/scream-7.webp",
+    post: "posters/scream-7.webp",
+    movie: "https://drive.google.com/file/d/1_JLTqeafV6v-f0ua7J_wVP-JNBJjF-Af/preview",
+    estreno: "maraton"
 },
 {
     id: "the-devil-wears-prada-2",
@@ -2591,7 +2619,7 @@ const MOVIES = [
     genres: ["Drama","Comedia"],
     description:"Andy Sachs regresa a Runway mientras Miranda Priestly explora un nuevo panorama mediático y el lugar que ocupa Runway en él. Se reencuentran con otra ex asistente, Emily, quien ahora dirige una marca de lujo con los fondos necesarios para asegurar la supervivencia de Runway.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/the-devil-wears-prada-2.webp",
     post: "posters/the-devil-wears-prada-2.webp",
     movie: "https://drive.google.com/file/d/1Il49GBj3wNwqactN52bsGTNC_1XdI90O/preview",
     estreno: "maraton"
@@ -2610,35 +2638,6 @@ const MOVIES = [
     post: "posters/The-Mandalorian-&-Grogu.webp",
     movie: "",
     estreno: "Próximamente"
-},
-{
-    id: "scary-movie-6",
-    title: "Scary Movie 6 - Terroríficamente Incorrecta",
-    year: 2026,
-    duration: "1h 36min",
-    rating: "B",
-    calidad: "720p",
-    genres: ["Terror","Comedia"],
-    description:"Un nuevo grupo de víctimas desprevenidas termina atrapado en una serie de situaciones absurdas y cada vez más ridículas, mientras la última entrega de la franquicia de terror-parodia se burla de las películas de terror modernas y de la cultura pop.",
-    trailerUrl: "trailers/",
-    image: image,
-    post: "posters/scary-movie-6.png",
-    movie: "https://drive.google.com/file/d/18qUf4wQScqwvKqEhSYG2NZunyPtuRR5u/preview"
-},
-{
-    id: "scream-7",
-    title: "Scream 7",
-    year: 2026,
-    duration: "1h 54m",
-    rating: "C",
-    calidad: "360p",
-    genres: ["Terror","Misterio","Horror","Misterio","Intigrante"],
-    description:"Ghostface regresa sediento de venganza - y esta vez es personal. Sidney Prescott (Neve Campbell) ha construido una vida tranquila con su familia, pero sus peor temor se hace realidad cuando su hija (Isabel May) se convierte en su próximo objetivo.",
-    trailerUrl: "trailers/",
-    image: image,
-    post: "posters/scream-7.webp",
-    movie: "https://drive.google.com/file/d/1_JLTqeafV6v-f0ua7J_wVP-JNBJjF-Af/preview",
-    estreno: "maraton"
 },
 {
     id: "movie-36_supergirl-2026",
@@ -2995,27 +2994,6 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1ZExdDZPZ6Dh4eJ7CnT2jaEH4p89Vh5qa/preview"
 },
 {
-    id: "chainsaw-man-arco-de-reze-720",
-    title: "Chainsaw Man  - Arco de Reze - Película completa en Español Latino 🇲🇽",
-    year: 2025,
-    duration: "1h 45m",
-    rating: "B",
-    calidad: "720p",
-    genres: ["Animación","Anime","Terror","Acción"],
-    description:"En medio de una guerra sangrienta entre demonios y cazadores, comienza otra batalla en el corazón de Denji al conocer a una misteriosa chica llamada Reze. Denji se prepara para su batalla más letal.",
-    trailerUrl: "trailers/",
-    keywords: [
-    "chainsawman",
-    "chainsawMan",
-    "chainsaw-man",
-    "denji",
-    "reze"
-    ],
-    image: "images/chainsaw-man-arco-de-reze.webp",
-    post: "posters/chainsaw-man-arco-de-reze.webp",
-    movie: "https://drive.google.com/file/d/1bz_9jKz7Ko-yIl07zRlzMfiQI9-d8OWO/preview"
-},
-{
     id: "chainsaw-man-arco-de-reze-480",
     title: "Chainsaw Man – La Película - Arco de Reze - SUB ESPAÑOL",
     year: 2025,
@@ -3046,10 +3024,9 @@ const MOVIES = [
     genres: ["Ciencia Ficción","Terror"],
     description:" Clark, un arquitecto frustrado y dueño de una tienda de muebles, descubre una puerta oculta en su sótano que lleva a los Backrooms: una dimensión paralela de espacios amarillos e infinitos donde las leyes del tiempo y la física no aplican.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/backrooms.webp",
     post: "posters/backrooms.webp",
-    movie: "https://drive.google.com/file/d/144bYfrTbd1Gv-loLy-e0r0GC9DlO8tw-/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/144bYfrTbd1Gv-loLy-e0r0GC9DlO8tw-/preview"
 },
 {
     id: "movie-59",
@@ -3076,7 +3053,7 @@ const MOVIES = [
     genres: ["Romance","Drama","Anime","Animación"],
     description:"Shôko Nishimiya, una estudiante de primaria sorda, empieza a sentir el bullying de sus nuevos compañeros cuando se cambia de colegio. El peor de todos es Ishida Shôya, quien termina por forzar que Nishimiya se cambie de escuela. Años después, Ishida buscará la redención de sus malas acciones.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/a-silent-voice.webp",
     post: "posters/a-silent-voice.webp",
     movie: "https://drive.google.com/file/d/151F3ZBRqkM6gBjw-si4wCj5AffCP83X_/preview"
 },
@@ -3090,7 +3067,7 @@ const MOVIES = [
     genres: ["Romance","Fantasía","Anime","Animación"],
     description:"Mitsuha es una adolescente que detesta su vida rural en el campo. Por otro lado, Taki es un chico que vive en Tokio y sueña con ser un artista o un arquitecto. Los destinos de estos jóvenes se entrelazan la noche en que dos estrellas caen del cielo, y comienzan a intercambiar sus cuerpos de la noche a la mañana. Con el pasar del tiempo, desarrollan maneras de comunicarse entre ellos y un creciente anhelo de conocerse en persona.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/your-name.webp",
     post: "posters/your-name.webp",
     movie: "https://drive.google.com/file/d/1ZdoZnu26R0NUr3JP69qKcYs9tobgAxJR/preview"
 },
@@ -3104,7 +3081,7 @@ const MOVIES = [
     genres: ["Terror"],
     description:"Dos hermanos gemelos encuentran un misterioso mono de cuerda y una serie de muertes atroces separan a su familia. Veinticinco años más tarde, el mono reanuda su macabra trayectoria, obligando a los hermanos separados a enfrentarse al juguete maldito.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/the-monkey.webp",
     post: "posters/the-monkey.webp",
     movie: "https://drive.google.com/file/d/1qIld9JeSOp3iCoy_nwEVwq5CTm79tcDf/preview"
 },
@@ -3121,7 +3098,7 @@ const MOVIES = [
     ],
     description:"Un jugador de béisbol profesional, cuya carrera ha sido truncada por problemas personales, se ve repentinamente fortalecido por un joven con síndrome de Down que trabaja en el almacén local.",
     trailerUrl: "trailers/el-poder-de-la-esperanza.mp4",
-    image: image,
+    image: "images/where-hope-grows.webp",
     post: "posters/where-hope-grows.webp",
     movie: "https://drive.google.com/file/d/1e2hRpDECb77HHVmEVR0lx9qb5xHaM9Y-/preview"
 },
@@ -3169,6 +3146,24 @@ const MOVIES = [
     image: "images/jeepers-creepers.webp",
     post: "posters/jeepers-creepers.webp",
     movie: "https://drive.google.com/file/d/1bjwD_wXros0Gp07L5sKCNDCOMYeNBBT5/preview",
+    estreno:"maraton"
+},
+{
+    id: "austin-powers3-goldmember",
+    title: "Austin Powers 3: En el Miembro de Oro",
+    year: 2002,
+    duration: "1h 30m",
+    rating: "B",
+    calidad: "720p",
+    genres: ["Acción","Comedia"],
+    description:"Tras fugarse de una cárcel de máxima seguridad, el Dr. Evil y Mini-Me unen fuerzas con Goldmember, un excéntrico villano obsesionado con el oro y la música disco. Juntos secuestran al legendario espía británico Nigel Powers, padre de Austin. Para rescatarlo, Austin viaja en el tiempo hasta 1975 y se reencuentra con Foxxy Cleopatra, una detective con quien tiene historia y que lo ayuda a investigar la guarida de los villanos. ",
+    keywords:[
+      "Austin Powers En Goldmember"
+    ],
+    trailerUrl: "trailers/",
+    image: "images/austin-powers3-goldmember.webp",
+    post: "posters/austin-powers3-goldmember.webp",
+    movie: "https://drive.google.com/file/d/1lNGkW-xPsGn72J6haxQ_iTIhwlCfXJHk/preview",
     estreno:"maraton"
 }
 ];

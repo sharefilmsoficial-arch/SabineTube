@@ -194,7 +194,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-leyenda-de-la-llorona.webp",
-    movie: "https://drive.google.com/file/d/1RmTB31IcjqnRj05Ms0bzgRm0ZVuBvxaf/preview",
+    movie: "https://drive.google.com/file/d/1s4mgazgmWSH_w1MYD-gsYOfXs3ppdfLa/preview",
     estreno: "maraton"
   },
   {
@@ -208,7 +208,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-leyenda-de-las-momias.webp",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1_A0qIAeAcTbtzK5v8QbMu-HJ6GEEGwmN/preview",
     estreno: "maraton"
   },
   {
@@ -222,7 +222,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-leyenda-del-chupacabras.webp",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1rS6Z2m5sWo2YxoGrMwWZiw40JbtKvscY/preview",
     estreno: "maraton"
   },
   {
@@ -239,7 +239,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-leyenda-del-charro-negro.webp",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1i3cJj1Lpn69VgRxYwfXwxojRu7C10evZ/preview",
     estreno: "maraton"
   },
   {
@@ -2108,8 +2108,8 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "movie-4",
-    title: "Proximamente | Spiderman: Brand New Day",
+    id: "spider-man4_brand-new-day",
+    title: "Spiderman: Un Nuevo Día",
     year: 2026,
     duration: "1h ",
     rating: "B",

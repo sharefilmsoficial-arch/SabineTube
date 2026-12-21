@@ -2119,8 +2119,8 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/spiderman-brand-new-day.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1qX7C21ui88YiVVdeHoUv-HmBbNDZHwGm/preview",
+    estreno: "maraton"
 },
 {
     id: "avengers5-doomsday",

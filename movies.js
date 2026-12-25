@@ -271,7 +271,7 @@ const MOVIES = [
   },
   {
     id: "la-venganza-del-charro-negro",
-    title: "La Venganza del Charro Negro | Próximamente",
+    title: "La Venganza del Charro Negro",
     year: 2026,
     duration: "1h 34min",
     rating: "A",
@@ -283,7 +283,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-venganza-del-charro-negro.jpg",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1yMxtz16R7hqm43aL3c3aMr9KUuhBZPQ1/preview",
     estreno: "Próximamente"
   },
   {

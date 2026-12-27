@@ -281,10 +281,10 @@ const MOVIES = [
       "la Leyenda del Charro Negro"
     ],
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/LaVenganzaCharroNegroPoster.webp",
     post: "posters/la-venganza-del-charro-negro.jpg",
     movie: "https://drive.google.com/file/d/1yMxtz16R7hqm43aL3c3aMr9KUuhBZPQ1/preview",
-    estreno: "Próximamente"
+    estreno: "maraton"
   },
   {
     id: "venom",
@@ -1824,20 +1824,6 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1uoIC4Fb31Eh_h1ws5j3wAAz_P52-QQIo/preview"
 },
 {
-    id: "spiderman-no-way-home",
-    title: "Spiderman: No Way Home",
-    year: 2021,
-    duration: "2h 28m ",
-    rating: "B",
-    calidad: "360p",
-    genres: ["Superhéroes","Acción","Ciencia ficción"],
-    description:"Tras descubrirse la identidad secreta de Peter Parker como Spider-Man, la vida del joven se vuelve una locura. Peter le pide ayuda al Doctor Strange para recuperar su vida, pero algo sale mal y provoca una fractura en el multiverso.",
-    trailerUrl: "trailers/",
-    image: "images/spiderman-no-way-home.webp",
-    post: "posters/spiderman-no-way-home.webp",
-    movie: "https://drive.google.com/file/d/1lr69sZq9KWpden-f7CMKDSn57lKl95Eo/preview"
-},
-{
     id: "the-expendables",
     title: "Los Indestructibles",
     year: 2000,
@@ -2108,6 +2094,20 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
+    id: "spiderman-no-way-home",
+    title: "Spiderman: No Way Home",
+    year: 2021,
+    duration: "2h 28m ",
+    rating: "B",
+    calidad: "360p",
+    genres: ["Superhéroes","Acción","Ciencia ficción"],
+    description:"Tras descubrirse la identidad secreta de Peter Parker como Spider-Man, la vida del joven se vuelve una locura. Peter le pide ayuda al Doctor Strange para recuperar su vida, pero algo sale mal y provoca una fractura en el multiverso.",
+    trailerUrl: "trailers/",
+    image: "images/spiderman-no-way-home.webp",
+    post: "posters/spiderman-no-way-home.webp",
+    movie: "https://drive.google.com/file/d/1lr69sZq9KWpden-f7CMKDSn57lKl95Eo/preview"
+},
+{
     id: "spider-man4_brand-new-day",
     title: "Spiderman: Un Nuevo Día",
     year: 2026,
@@ -2217,7 +2217,7 @@ const MOVIES = [
 },
 {
     id: "movie-10",
-    title: "Proximamente | El Grinch",
+    title: "El Grinch",
     year: 2000,
     duration: "1h ",
     rating: "B",
@@ -2495,8 +2495,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: "images/the-proposal.webp",
     post: "posters/the-proposal.webp",
-    movie: "https://drive.google.com/file/d/1Ty3Txn_Vx-7m37MnRMRP8_JJ2ggcgKgW/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/1Ty3Txn_Vx-7m37MnRMRP8_JJ2ggcgKgW/preview"
 },
 {
     id: "movie-28",
@@ -2504,7 +2503,7 @@ const MOVIES = [
     year: 2014,
     duration: "1h ",
     rating: "B",
-    calidad: "360p",
+    calidad: "720p",
     genres: ["..."],
     description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
     trailerUrl: "trailers/",
@@ -2600,7 +2599,7 @@ const MOVIES = [
     year: 2026,
     duration: "1h 54m",
     rating: "C",
-    calidad: "360p",
+    calidad: "720p",
     genres: ["Terror","Misterio","Horror","Misterio","Intigrante"],
     description:"Ghostface regresa sediento de venganza - y esta vez es personal. Sidney Prescott (Neve Campbell) ha construido una vida tranquila con su familia, pero sus peor temor se hace realidad cuando su hija (Isabel May) se convierte en su próximo objetivo.",
     trailerUrl: "trailers/",
@@ -2686,18 +2685,18 @@ const MOVIES = [
 },
 {
     id: "coyote-vs-acme",
-    title: "Muy Proximamente | Coyote vs. Acme",
+    title: "Coyote vs. Acme",
     year: 2026,
-    duration: "1h ",
-    rating: "B",
-    calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    duration: "1h 43min",
+    rating: "A",
+    calidad: "720p",
+    genres: ["Comedia","Aventura"],
+    description:"Después de que los artefactos de Acme le fallan demasiadas veces en su obstinada persecución del Correcaminos, el Coyote decide contratar a un abogado venido a menos para demandar a la poderosa Corporación ACME.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/coyote-vs-acme.webp",
     post: "posters/coyote-vs-acme.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1i1iKmlAjIem5VjJAPWoRdV_oaAl1xdFh/preview",
+    estreno: "maraton"
 },
 {
     id: "movie-40_the-legend-of-aang_the-last-airbender",
@@ -2973,7 +2972,7 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "chainsaw-man-arco-de-reze-1080",
+    id: "chainsaw-man-arco-de-reze",
     title: "Chainsaw Man  - Arco de Reze - Película completa en Español Latino Cálidad 1080p",
     year: 2025,
     duration: "1h 45m",
@@ -2994,7 +2993,7 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1ZExdDZPZ6Dh4eJ7CnT2jaEH4p89Vh5qa/preview"
 },
 {
-    id: "chainsaw-man-arco-de-reze-480",
+    id: "chainsaw-man-arco-de-reze-jap",
     title: "Chainsaw Man – La Película - Arco de Reze - SUB ESPAÑOL",
     year: 2025,
     duration: "1h 45m",
@@ -3186,6 +3185,5 @@ const MOVIES = [
     estreno:"maraton"
 }
 ];
-
 // (Opcional) Exponerlo globalmente
 window.MOVIES = MOVIES;
